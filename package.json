@@ -1,0 +1,13 @@
+{
+  "name": "bytechwebsite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "resend": "^6.6.0"
+  }
+}
