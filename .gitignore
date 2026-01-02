@@ -6,7 +6,7 @@ yarn-error.log*
 
 # Env
 .env
-.env.*
+node_modules
 
 # Docker
 .dockerignore
